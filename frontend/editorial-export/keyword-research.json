@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-05",
+  "market": "Google US",
+  "provider": "Serpstat via treg",
+  "requestedKeywords": 100,
+  "note": "Only provider-reported rows are measured. Missing terms have unknown volume, not zero.",
+  "result": {
+    "id": "breaksy-keywords-2026-12-05",
+    "result": {
+      "data": [
+        {
+          "region_queries_count": 10,
+          "region_queries_count_wide": 0,
+          "cost": 0,
+          "concurrency": 19,
+          "keyword": "quit smoking at work",
+          "found_results": 136000000,
+          "types": [
+            "a_box_fsnippet",
+            "also_asks"
+          ],
+          "geo_names": [],
+          "social_domains": [],
+          "right_spelling": null,
+          "difficulty": 2,
+          "lang": "en",
+          "suggestions_count": 2,
+          "keywords_count": 15,
+          "intents": [
+            "informational"
+          ]
+        }
+      ],
+      "summary_info": {
+        "page": 1,
+        "left_lines": 1115702
+      }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "baseURL": "https://breaksy-1.vercel.app",
+  "captures": [
+    {
+      "name": "01-auth",
+      "route": "/auth",
+      "title": "Breaksy"
+    },
+    {
+      "name": "02-home-mobile",
+      "route": "/",
+      "title": "Breaksy"
+    },
+    {
+      "name": "03-fox-companion",
+      "route": "/fox",
+      "title": "Breaksy"
+    },
+    {
+      "name": "04-wardrobe",
+      "route": "/marketplace",
+      "title": "Breaksy"
+    },
+    {
+      "name": "05-quit-plan",
+      "route": "/quit-plan",
+      "title": "Breaksy"
+    },
+    {
+      "name": "06-private-selfies",
+      "route": "/selfies",
+      "title": "Breaksy"
+    },
+    {
+      "name": "07-daily-checkin",
+      "route": "/daily-checkin",
+      "title": "Breaksy"
+    },
+    {
+      "name": "08-rewards",
+      "route": "/rewards",
+      "title": "Breaksy"
+    },
+    {
+      "name": "09-games-hub",
+      "route": "/games",
+      "title": "Breaksy"
+    },
+    {
+      "name": "09b-play-tab",
+      "route": "/play",
+      "title": "Breaksy"
+    },
+    {
+      "name": "14-craving-rescue",
+      "route": "/panic",
+      "title": "Breaksy"
+    },
+    {
+      "name": "15-coach",
+      "route": "/coach",
+      "title": "Breaksy"
+    },
+    {
+      "name": "16-community",
+      "route": "/social",
+      "title": "Breaksy"
+    },
+    {
+      "name": "17-profile",
+      "route": "/profile",
+      "title": "Breaksy"
+    },
+    {
+      "name": "18-home-desktop",
+      "route": "/",
+      "title": "Breaksy"
+    }
+  ],
+  "gameChecks": [
+    {
+      "game": "smoking",
+      "width": 390,
+      "height": 774,
+      "coloredSamples": 1,
+      "totalSamples": 7
+    },
+    {
+      "game": "alcohol",
+      "width": 390,
+      "height": 774,
+      "coloredSamples": 5,
+      "totalSamples": 7
+    },
+    {
+      "game": "vaping",
+      "width": 390,
+      "height": 774,
+      "coloredSamples": 7,
+      "totalSamples": 7
+    },
+    {
+      "game": "phone",
+      "width": 390,
+      "height": 774,
+      "coloredSamples": 2,
+      "totalSamples": 7
+    }
+  ],
+  "desktopCanvas": {
+    "width": 1366,
+    "height": 830
+  },
+  "consoleErrors": []
+}

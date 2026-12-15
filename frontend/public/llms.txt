@@ -1,0 +1,19 @@
+# Breaksy
+
+Breaksy is a recovery companion for people changing smoking, vaping, alcohol, phone, and related habits.
+
+## Primary resources
+- https://breaksy-1.vercel.app/: Product overview
+- https://breaksy-1.vercel.app/blog: Editorial guidance
+- https://breaksy-1.vercel.app/sitemap.xml: Public resource index
+- https://breaksy-1.vercel.app/privacy-policy: Privacy policy
+
+## Articles
+- https://breaksy-1.vercel.app/blog/what-to-do-when-a-craving-hits
+- https://breaksy-1.vercel.app/blog/build-a-quit-plan-that-fits-real-life
+- https://breaksy-1.vercel.app/blog/how-to-recover-after-a-slip
+- https://breaksy-1.vercel.app/blog/why-private-progress-tracking-helps
+- https://breaksy-1.vercel.app/blog/support-someone-who-is-quitting
+- https://breaksy-1.vercel.app/blog/design-a-calmer-phone-routine
+
+Content is educational, not medical care. The private editorial draft library is not published guidance. Alcohol withdrawal can require urgent medical care. Listing resources here does not guarantee retrieval or citations by AI systems.
